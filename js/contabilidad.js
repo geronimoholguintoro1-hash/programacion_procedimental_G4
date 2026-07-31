@@ -1,6 +1,6 @@
 let ventas = "";
 let fecha = "";
-let ingresos = "";
+let ingresos = document.getElementById("ingresos").value;
 let egresos = "";
 let concepto = "";
 let valor = "";
